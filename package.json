@@ -1,0 +1,52 @@
+{
+  "name": "@local/mentor-bench",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Mentor bench: a project-based coding mentor layer for DeepSeek Harness sessions, with local Git awareness.",
+  "homepage": "https://github.com/kiyose408/mentor-bench#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiyose408/mentor-bench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kiyose408/mentor-bench/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "mentor",
+    "coding-education",
+    "code-review"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

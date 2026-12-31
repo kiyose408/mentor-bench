@@ -1,0 +1,3 @@
+- insert:
+    - id: mentor-bench
+      name: '@local/mentor-bench'

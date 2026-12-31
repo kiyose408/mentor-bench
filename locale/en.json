@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mentor bench",
+    "description": "Adds a project-based mentor to the current coding session: plan a project together, split it into verifiable units with estimates, get direct operational answers whenever you ask, and hold a code review meeting when you choose. Since 0.2 it is aware of the local Git repository: the workbench shows the branch, HEAD, commits awaiting review and uncommitted changes; opening a review stores a Git snapshot, and only a passing review advances the reviewed baseline. Review annotations, knowledge cards and recurring error patterns live in the workspace file .mentor/state.json; open the workbench from the Mentor bar below the input box, or type /mentor for the current state and next step. It only reads local git commands — it does not commit, push, or connect to remote repositories, PRs or CI. By default the mentor only gives advice and does not edit your source files (a conversational contract, not enforced file-tool blocking). No automatic grading."
+  }
+}
